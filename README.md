@@ -11,16 +11,16 @@ Backend
 The server and business logic will be built with Node.js, a JavaScript runtime environment that allows for high concurrency and efficient handling of input/output operations. This is ideal for our application, as it will process multiple transactions and user requests simultaneously.
 Database
 We will use PostgreSQL as our relational database. We chose PostgreSQL for its robustness, data integrity, and ability to securely handle large volumes of information. It is the perfect choice for managing accounting records and user data.
-What is the solution?
 
 
+### What is the solution?
 ### Solution
 The application will have two main interfaces: one for users (local and foreign) and one for merchants (stores and street vendors).
 For Users: They will be able to buy products from local merchants and pay digitally. The application will facilitate payments with cards, integrating foreign currencies. Also, local users will be able to request micro-loans directly through the app to cover their purchases, eliminating the need to borrow from informal lenders.
 For Merchants and Street Vendors: They will be able to register their businesses and products, manage inventory, and receive digital payments. The application will generate accounting records for all transactions, which will give them clearer and more secure financial control. Receiving payments from foreigners will be simplified, as the system will automatically convert the payment to their national currency.
-What are the benefits?
 
 
+### What are the benefits?
 ## Solution
 The application will have two main interfaces: one for users (local and foreign) and one for merchants (stores and street vendors).
 For Users: They will be able to buy products from local businesses and pay digitally, or with cash if they prefer. The application will facilitate payments with cards and will allow foreign customers to make secure transactions without the need to carry cash. Additionally, local users can request micro-loans directly through the app to cover their purchases, eliminating the need for informal lending.
