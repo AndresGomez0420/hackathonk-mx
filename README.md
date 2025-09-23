@@ -54,11 +54,13 @@ These functions are essential for the growth and sustainability of local busines
     • Loan application and management: Merchants must be able to apply for micro-loans to finance their purchases. The application should keep a record of payments and balances.
     • Accounting history: Every user and business must have access to a detailed record of all their transactions, payments, and collections.
     • Sales reports: Tools that allow merchants to generate financial reports for a clearer overview of their income.
-Who will be responsible for building what part?
-    • Andrés Gómez Abraham – (Leader): Database creation
-    • Pérez Oliver Caerlos Ernesto – (Presenter): Consumption of Interledger APIs from the backend
-    • Aguilar Pineda Alan Fernando – (Dev): View creation
-    • Barrientos Navarrete Antonio Ramsés – (Dev): View creation 2
+
+### Who will be responsible for building what part?
+
+#    • Andrés Gómez Abraham – (Leader): Database creation
+ #   • Pérez Oliver Caerlos Ernesto – (Presenter): Consumption of Interledger APIs from the backend
+  #  • Aguilar Pineda Alan Fernando – (Dev): View creation
+   # • Barrientos Navarrete Antonio Ramsés – (Dev): View creation 2
 
 
 
