@@ -57,10 +57,10 @@ These functions are essential for the growth and sustainability of local busines
 
 ### Who will be responsible for building what part?
 
-#    • Andrés Gómez Abraham – (Leader): Database creation
- #   • Pérez Oliver Caerlos Ernesto – (Presenter): Consumption of Interledger APIs from the backend
-  #  • Aguilar Pineda Alan Fernando – (Dev): View creation
-   # • Barrientos Navarrete Antonio Ramsés – (Dev): View creation 2
+###    • Andrés Gómez Abraham – (Leader): Database creation
+ ###   • Pérez Oliver Caerlos Ernesto – (Presenter): Consumption of Interledger APIs from the backend
+  ###  • Aguilar Pineda Alan Fernando – (Dev): Creating views
+   ### • Barrientos Navarrete Antonio Ramsés – (Dev): Creating views 2
 
 
 
